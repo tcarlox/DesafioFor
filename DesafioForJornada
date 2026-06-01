@@ -1,0 +1,31 @@
+# For é um comando que repete um bloco de código um determinado número de vezes.
+for i in range(1, 10):
+    print(i)
+
+lista_de_alunos = ["Ana", "Bob", "Carol", "Dan", "Elise"]
+
+for aluno in lista_de_alunos:
+    print(aluno)
+
+# Para separarmos palavras usamos o split
+# Segundo o Luciano, split é legal para nuvem de palavras, pois conta o número de palavras.
+# Mas não conta o número de vezes que a palavra aparece.
+# Ele citou scrap também para o uso de split
+texto = "a raposa marrom salta sobre o cachorro preguiçoso mais preguiçoso"
+palavras = texto.split()
+
+# O dicionário servirá para armazenar a contagem das palavras
+contagem_palavras = {}
+
+# Veja que caso não tenha a palavra, ele deverá adicionar (else), caso contrário incrementa+
+for palavra in palavras:
+    if palavra in contagem_palavras:
+        contagem_palavras[palavra] += 1
+    else:
+        contagem_palavras[palavra] = 1
+print(contagem_palavras)
+
+# Caso eu quisesse retirar uma palavra bastava user o seguinte:
+# novo_texto = texto.replace("preguiçoso", "")
+# print(novo_texto.split())  # note que agora a contagem é outra
+# Se um dia você for líder de um time, pegue o código dos seus amigos e debug um por um pra saber o que ocorre
